@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>http://localhost:1717/OauthRedirect</callbackUrl>
+    <certificate>MIIDmTCCAoGgAwIBAgIUb9fHFjrl4Vq/NG2kQBXzlrSVD5kwDQYJKoZIhvcNAQEL
+BQAwdTELMAkGA1UEBhMCR0IxDjAMBgNVBAgMBVBhcmlzMQ4wDAYDVQQHDAVQYXJp
+czEVMBMGA1UECgwMSGFyZGlzIEdyb3VwMRQwEgYDVQQLDAtzZmR4LWhhcmRpczEZ
+MBcGA1UEAwwQaGFyZGlzLWdyb3VwLmNvbTAeFw0yNjEyMTAwOTQ4NTNaFw0zNjEy
+MDcwOTQ4NTNaMHUxCzAJBgNVBAYTAkdCMQ4wDAYDVQQIDAVQYXJpczEOMAwGA1UE
+BwwFUGFyaXMxFTATBgNVBAoMDEhhcmRpcyBHcm91cDEUMBIGA1UECwwLc2ZkeC1o
+YXJkaXMxGTAXBgNVBAMMEGhhcmRpcy1ncm91cC5jb20wggEiMA0GCSqGSIb3DQEB
+AQUAA4IBDwAwggEKAoIBAQC1aRCcBlspgfQ0kROWtAK3ryasV27Da8KI856xv82h
+WgtWcCfc8uigTPypbSiNT75JQYtpDWxh+AAQET3O8E3uh6OkJbXAsN2Nf8y1imWA
+PnXfleSL6NXtPs4jQQxpaFOyxgYSlDNQW48x39yGoH544NYoDnhDr9NWx92y8YmH
+KZRAOeUeEzPm9NwE1iVquGjkNx8/b6TCf2A+OVRggihvlIucNLA8qVQDliLH0NL0
+8VPJ476sZVZtB19ZrwzQA2ds+lMD8eXeDy4GK3+q6cyqGbC3ZgBNeQEonJ8HUGAw
+I2b++JB6O8N+8jJUqRs1n+A0QRg9mpm5qPszcziX35unAgMBAAGjITAfMB0GA1Ud
+DgQWBBQ/6is94rhxfeVcMzK6VhPsLttepzANBgkqhkiG9w0BAQsFAAOCAQEAZ1ty
+8Jf9o15Fb8O9G1RZ4ze/o859YvAmDL9roDotXRiIxaA99TD2dwFwKf3tJZYqDOm/
+L4dmz8jeovgMd6inr2BfEo1HBO9dqcPyX7aV+Kj/MEonnknJaVWH98XY4H03orCW
+IYqXELBCnw7Dkz3FdUnITi8Mvjr+KmmsNavb6UxLEbwaefulQse8uPZwGq1RvmjL
+x/v3ECP3CjSOOYDxcRlUeHFYqS99zyliomLVY3nlLHJ9UHqE0O/zD50zYcFZ/bOb
+CW9c9BIeqJ6RCQzP08QPHQeSFu38opgJEB1F1dAOAnibAxdtkFGzazWaslJiwrsh
+yiOVnOIrDld4KMlsmg==</certificate>
+    <consumerKey>hLnFQ1WgmdbTz/nFYULWJSh6UN7U9odPbyUNdUXLBs7EoGiM0zxa/tCJ7IvBC5fdaxy93gg+B2SPxI7zi9WJH7qBt739/YXbAdMIidAFl6Qo/NIoFaew2mj</consumerKey>
+    <externalClientApplication>sfdxhardismon_orgfarm_09778866</externalClientApplication>
+    <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>
+    <isCodeCredFlowEnabled>false</isCodeCredFlowEnabled>
+    <isCodeCredPostOnly>false</isCodeCredPostOnly>
+    <isConsumerSecretOptional>true</isConsumerSecretOptional>
+    <isDPopEnabled>false</isDPopEnabled>
+    <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+    <isEnforceRefreshTokenTTL>true</isEnforceRefreshTokenTTL>
+    <isIntrospectAllTokens>false</isIntrospectAllTokens>
+    <isMtlsEnabled>false</isMtlsEnabled>
+    <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+    <isPkceRequired>true</isPkceRequired>
+    <isRefreshTokenRotationEnabled>true</isRefreshTokenRotationEnabled>
+    <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+    <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+    <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+    <label>sfdxhardismon_orgfarm_09778866 Global OAuth</label>
+    <shouldRotateConsumerKey>false</shouldRotateConsumerKey>
+    <shouldRotateConsumerSecret>false</shouldRotateConsumerSecret>
+</ExtlClntAppGlobalOauthSettings>
