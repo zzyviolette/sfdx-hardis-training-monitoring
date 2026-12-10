@@ -1,0 +1,4 @@
+instanceUrl: https://orgfarm-09778866a1-dev-ed.develop.my.salesforce.com
+targetUsername: zzyviolette.ec74cc1fb3ec@agentforce.com
+msTeamsWebhookUrl:
+deploymentRepository: https://github.com/zzyviolette/sfdx-hardis-training
